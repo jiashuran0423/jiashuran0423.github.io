@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olivia | Personal Homepage</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Olivia</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-greeting fade-in">Hello, I'm</p>
+      <h1 class="hero-name fade-in delay-1">Olivia</h1>
+      <p class="hero-tagline fade-in delay-2">Squash Player &bull; Avid Reader &bull; Gamer</p>
+      <a href="#about" class="hero-cta fade-in delay-3">Learn More About Me</a>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-content">
+        <div class="about-avatar reveal">
+          <div class="avatar-placeholder">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="45" r="22" fill="#7c3aed"/>
+              <ellipse cx="60" cy="100" rx="38" ry="25" fill="#7c3aed"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>Hi there! I'm <strong>Olivia</strong>, also known as <strong>jiashuran0423</strong> online. I'm a passionate individual who loves staying active, diving into great books, and exploring virtual worlds through video games.</p>
+          <p>When I'm not on the squash court or lost in a good book, you'll likely find me playing <em>Identity V</em> — feel free to add me using my in-game ID: <span class="highlight">恩然的Olivia</span>.</p>
+          <p>I believe in balancing an active lifestyle with creative hobbies, and I'm always looking for new adventures both in and out of the game.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section class="section hobbies" id="hobbies">
+    <div class="container">
+      <h2 class="section-title reveal">My Hobbies</h2>
+      <div class="hobbies-grid">
+
+        <!-- Squash -->
+        <div class="hobby-card reveal">
+          <div class="hobby-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="32" cy="20" rx="14" ry="18" fill="none" stroke="currentColor" stroke-width="3"/>
+              <line x1="32" y1="38" x2="32" y2="60" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              <line x1="24" y1="50" x2="40" y2="50" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Squash</h3>
+          <p>Fast-paced rallies on the court keep me energized and focused. Squash is my go-to sport for staying fit and competitive.</p>
+        </div>
+
+        <!-- Reading -->
+        <div class="hobby-card reveal">
+          <div class="hobby-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 12 C8 12 20 8 32 14 C44 8 56 12 56 12 L56 50 C56 50 44 46 32 52 C20 46 8 50 8 50 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <line x1="32" y1="14" x2="32" y2="52" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Reading</h3>
+          <p>From fiction to non-fiction, I love immersing myself in stories and expanding my knowledge through books of all genres.</p>
+        </div>
+
+        <!-- Video Games -->
+        <div class="hobby-card reveal">
+          <div class="hobby-icon">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="18" width="48" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="3"/>
+              <circle cx="22" cy="33" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="42" cy="29" r="2.5" fill="currentColor"/>
+              <circle cx="46" cy="35" r="2.5" fill="currentColor"/>
+              <line x1="16" y1="48" x2="20" y2="54" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="48" y1="48" x2="44" y2="54" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Video Games</h3>
+          <p>I'm an avid gamer with a special love for <em>Identity V</em>. Strategy, teamwork, and quick reflexes — that's what it's all about!</p>
+          <span class="game-tag">Identity V &bull; ID: 恩然的Olivia</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <div class="contact-content reveal">
+        <p>I'd love to connect! Whether it's for a squash match, a book recommendation, or a game night — don't hesitate to reach out.</p>
+        <div class="contact-links">
+          <a href="mailto:olivia.123.123" class="contact-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13L2 4"/></svg>
+            Email Me
+          </a>
+          <a href="https://github.com/jiashuran0423" target="_blank" rel="noopener noreferrer" class="contact-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Olivia (jiashuran0423). All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
